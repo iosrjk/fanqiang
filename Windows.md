@@ -29,11 +29,11 @@ Clash Verge 是 Windows 平台常见的 Clash 客户端。
 <td align="center"><strong>Windows 下载</strong></td>
 <td>
 
-<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64-setup.exe">
+<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe">
 <img src="https://img.shields.io/badge/Setup-x64-2d7d9a?logo=windows">
 </a>
 <br>
-<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64_fixed_webview2-setup.exe">
+<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe">
 <img src="https://img.shields.io/badge/Webview2-x64-67b7d1?logo=windows">
 </a>
 
@@ -44,11 +44,11 @@ Clash Verge 是 Windows 平台常见的 Clash 客户端。
 <td align="center"><strong>Windows 备用</strong></td>
 <td>
 
-<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64-setup.exe">
+<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe">
 <img src="https://img.shields.io/badge/Setup-x64-2d7d9a?logo=windows">
 </a>
 <br>
-<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64_fixed_webview2-setup.exe">
+<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe">
 <img src="https://img.shields.io/badge/Webview2-x64-67b7d1?logo=windows">
 </a>
 

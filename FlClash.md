@@ -38,15 +38,15 @@ FlClash 是一款简洁、开源、跨平台的 Clash 代理客户端，帮助�
 <td align="center"><strong>Android 下载</strong></td>
 <td>
 
-<a href="https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-arm64-v8a.apk">
+<a href="https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk">
 <img src="https://img.shields.io/badge/APK-ARMv8-168039?logo=android">
 </a>
 <br>
-<a href="https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-armeabi-v7a.apk">
+<a href="https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-armv7.apk">
 <img src="https://img.shields.io/badge/APK-ARMv7-45bf55?logo=android">
 </a>
 <br>
-<a href="https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-x86_64.apk">
+<a href="https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-amd64.apk">
 <img src="https://img.shields.io/badge/APK-x64-96ed89?logo=android">
 </a>
 
@@ -57,15 +57,15 @@ FlClash 是一款简洁、开源、跨平台的 Clash 代理客户端，帮助�
 <td align="center"><strong>Android 备用</strong></td>
 <td>
 
-<a href="https://gh-proxy.org/https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-arm64-v8a.apk">
+<a href="https://gh-proxy.org/https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk">
 <img src="https://img.shields.io/badge/APK-ARMv8-168039?logo=android">
 </a>
 <br>
-<a href="https://gh-proxy.org/https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-armeabi-v7a.apk">
+<a href="https://gh-proxy.org/https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-armv7.apk">
 <img src="https://img.shields.io/badge/APK-ARMv7-45bf55?logo=android">
 </a>
 <br>
-<a href="https://gh-proxy.org/https://github.com/chen08209/FlClash/releases/download/v0.8.96/FlClash-0.8.96-android-x86_64.apk">
+<a href="https://gh-proxy.org/https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-amd64.apk">
 <img src="https://img.shields.io/badge/APK-x64-96ed89?logo=android">
 </a>
 

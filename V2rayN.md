@@ -29,7 +29,7 @@ V2rayN 是 Windows 平台常见的客户端。
 <td align="center"><strong>Windows 下载</strong></td>
 <td>
 
-<a href="https://github.com/2dust/v2rayN/releases/download/7.24.8/v2rayN-windows-64.zip">
+<a href="https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip">
 <img src="https://img.shields.io/badge/Portable-x64-2d7d9a?logo=windows">
 </a>
 
@@ -41,7 +41,7 @@ V2rayN 是 Windows 平台常见的客户端。
 <td align="center"><strong>Windows 备用</strong></td>
 <td>
 
-<a href="https://gh-proxy.org/https://github.com/2dust/v2rayN/releases/download/7.24.8/v2rayN-windows-64.zip">
+<a href="https://gh-proxy.org/https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip">
 <img src="https://img.shields.io/badge/Portable-x64-2d7d9a?logo=windows">
 </a>
 

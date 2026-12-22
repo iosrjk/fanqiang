@@ -28,11 +28,11 @@
 <td align="center"><strong>macOS 下载</strong></td>
 <td>
 
-<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_aarch64.dmg">
+<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_aarch64.dmg">
 <img src="https://img.shields.io/badge/DMG-Apple%20Silicon-000000?logo=apple">
 </a>
 <br>
-<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64.dmg">
+<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.dmg">
 <img src="https://img.shields.io/badge/DMG-Intel%20x64-00A9E0?logo=apple">
 </a>
 
@@ -43,11 +43,11 @@
 <td align="center"><strong>macOS 备用</strong></td>
 <td>
 
-<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_aarch64.dmg">
+<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_aarch64.dmg">
 <img src="https://img.shields.io/badge/DMG-Apple%20Silicon-000000?logo=apple">
 </a>
 <br>
-<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_x64.dmg">
+<a href="https://gh-proxy.org/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.dmg">
 <img src="https://img.shields.io/badge/DMG-Intel%20x64-00A9E0?logo=apple">
 </a>
 
