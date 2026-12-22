@@ -26,12 +26,12 @@ jobs:
 
       - name: Commit updated links
         run: |
-          if git diff --quiet -- download.md; then
+          if git diff --quiet -- "*.md"; then
             echo "No release link changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add download.md
+          git add "*.md"
           git commit -m "chore: update client release links"
           git push
