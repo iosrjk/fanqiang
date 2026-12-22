@@ -3,7 +3,15 @@ from __future__ import annotations
 import json, re, sys, urllib.request
 from pathlib import Path
 
-DOWNLOAD = Path(__file__).resolve().parents[1] / "download.md"
+ROOT = Path(__file__).resolve().parents[1]
+TARGET_FILES = [
+    ROOT / "download.md",
+    ROOT / "Windows.md",
+    ROOT / "Mac.md",
+    ROOT / "V2rayN.md",
+    ROOT / "ClashMeta.md",
+    ROOT / "FlClash.md",
+]
 UA = "xhj-release-updater/1.0"
 
 PROJECTS = {
@@ -14,9 +22,9 @@ PROJECTS = {
         r"Clash[ .]Verge[_-].*?_x64\.dmg$",
     ],
     "chen08209/FlClash": [
-        r"FlClash-.*-android-arm64-v8a\.apk$",
-        r"FlClash-.*-android-armeabi-v7a\.apk$",
-        r"FlClash-.*-android-x86_64\.apk$",
+        r"FlClash-.*-android-arm64(?:-v8a)?\.apk$",
+        r"FlClash-.*-android-(?:armeabi-v7a|armv7)\.apk$",
+        r"FlClash-.*-android-(?:x86_64|amd64)\.apk$",
     ],
     "2dust/v2rayN": [
         r"v2rayN-windows-64\.zip$",
@@ -64,20 +72,32 @@ def direct_and_proxy_replace(text: str, repo: str, new_urls: dict[str,str]) -> t
     return text,count
 
 def main() -> int:
-    text=DOWNLOAD.read_text(encoding="utf-8")
-    total=0
-    summary=[]
+    releases = {}
+    summary = []
     for repo, patterns in PROJECTS.items():
-        rel=latest(repo)
-        tag=rel.get("tag_name", "?")
-        selected=choose_assets(rel, patterns)
-        missing=[p for p in patterns if p not in selected]
+        rel = latest(repo)
+        tag = rel.get("tag_name", "?")
+        selected = choose_assets(rel, patterns)
+        missing = [p for p in patterns if p not in selected]
         if missing:
             print(f"WARN {repo} {tag}: missing {len(missing)} expected asset(s)", file=sys.stderr)
-        text,n=direct_and_proxy_replace(text,repo,selected)
-        total+=n
+        releases[repo] = selected
         summary.append(f"{repo}: {tag} ({len(selected)}/{len(patterns)} assets)")
-    DOWNLOAD.write_text(text,encoding="utf-8")
+
+    total = 0
+    for path in TARGET_FILES:
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        updated = text
+        file_count = 0
+        for repo, selected in releases.items():
+            updated, n = direct_and_proxy_replace(updated, repo, selected)
+            file_count += n
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+        total += file_count
+
     print("\n".join(summary))
     print(f"URLs replaced: {total}")
     return 0
